@@ -40,8 +40,8 @@ with your automaton open, then go to `Properties → Test Inference Observabilit
 ![infobs_menu](https://github.com/Summer2023SHY/JDec/assets/55358516/182e2c27-b01b-4362-a19d-a2d2740ae35c)
 
 If you want the inference level to be calculated and displayed, then
-press "Yes" in the popup. If not, select "No" instead. If the system
-is determined to be not inference observable, your response will be ignored.
+press "Yes" in the popup. If not, select "No" instead. _If the system_
+_is determined to be not inference observable, your response will be ignored._
 
 ![inflevel_popup](https://github.com/Summer2023SHY/JDec/assets/55358516/ca37b651-dee4-4225-9e9e-ca3b920907f2)
 
